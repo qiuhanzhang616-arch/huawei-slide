@@ -1,0 +1,4 @@
+interface:
+  display_name: "huawei slide"
+  short_description: "用华为风味模板制作可编辑的汇报，并在 Microsoft PowerPoint 中检查排版"
+  default_prompt: "请用 $huawei-slide 将这份材料做成华为风味的可编辑 PPTX，并在 Microsoft Office PowerPoint 中逐页检查。"
